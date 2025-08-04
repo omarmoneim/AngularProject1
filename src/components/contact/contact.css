@@ -1,0 +1,38 @@
+h1{
+  color: #2C3E50;
+}
+
+.contact-icon{
+ position: relative;
+   color: #2C3E50;
+
+}
+
+.contact-icon::before {
+content: ' ';
+position: absolute;
+background-color: #2C3E50;
+border-radius: 2px;
+width: 100px;
+height: 5px;
+left: 40px;
+top: -8px;
+}
+.contact-icon::after {
+content: ' ';
+position: absolute;
+background-color: #2C3E50;
+border-radius: 2px;
+width: 100px;
+height: 5px;
+left: -120px;
+top: -8px;
+}
+
+
+.form-control{
+  border-top: transparent;
+  border-left: transparent;
+  border-right: transparent;
+  box-shadow: unset;
+}

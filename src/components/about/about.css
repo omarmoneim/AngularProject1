@@ -1,0 +1,30 @@
+section{
+    background-color: #1ABC9C;
+
+}
+
+
+.about-icon{
+ position: relative;
+}
+
+.about-icon::before {
+content: ' ';
+position: absolute;
+background-color: white;
+border-radius: 2px;
+width: 100px;
+height: 5px;
+left: 40px;
+top: 4px;
+}
+.about-icon::after {
+content: ' ';
+position: absolute;
+background-color: white;
+border-radius: 2px;
+width: 100px;
+height: 5px;
+left: -120px;
+top: 4px;
+}

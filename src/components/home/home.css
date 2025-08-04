@@ -1,0 +1,40 @@
+section{
+  background-color: #1ABC9C;
+}
+
+section.home-info img{
+  width: 40%;
+}
+@media screen and (min-width:800px){
+  section .home-info img{
+    width: 18%;
+  }
+}
+
+.home-info .home-icon{
+ position: relative;
+}
+
+.home-info .home-icon::before {
+content: ' ';
+position: absolute;
+background-color: white;
+border-radius: 2px;
+width: 100px;
+height: 5px;
+left: 40px;
+top: -8px;
+}
+.home-info .home-icon::after {
+content: ' ';
+position: absolute;
+background-color: white;
+border-radius: 2px;
+width: 100px;
+height: 5px;
+left: -120px;
+top: -8px;
+}
+
+
+

@@ -1,0 +1,11 @@
+section{
+  background-color: #545454;
+  padding-bottom: 50px;
+
+}
+.notFound{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}

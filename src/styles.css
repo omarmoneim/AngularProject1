@@ -1,0 +1,19 @@
+/* You can add global styles to this file, and also import other style files */
+div{
+
+  animation-name: slideIn;
+  animation-duration:1.4s;
+  animation-timing-function: ease-in-out;
+}
+
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
